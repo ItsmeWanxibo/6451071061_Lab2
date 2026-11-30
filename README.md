@@ -61,15 +61,3 @@ Tên file: `6451071061_LAB2_Bai<X>.ipynb` (mỗi Câu một file).
 |---|---|---|
 | Bài 7 | Bai7 | Nhận dạng số viết tay (sklearn digits, cây ID3) + 2 ảnh tự chụp |
 | Bài 2 (Trang 32) | BaiThem2 | Bài tập thêm 2: tính F-measure của các bài tập cơ bản |
-
-## Chuẩn bị chạy (Google Colab)
-1. Upload notebook cần chạy lên Colab, rồi upload các file dữ liệu vào thư mục làm việc (biểu tượng thư mục bên trái):
-   `adult_data.csv`, `adult_test.csv`, `winequality-red.csv`, `heart.csv`, `mushrooms.csv`; riêng Bai7 cần thêm 2 ảnh `test_image_Bai7.jpg` (số 1) và `test_image_Bai7_1.jpg` (số 2).
-2. Runtime -> Run all.
-3. Chụp màn hình **toàn màn hình**, thấy taskbar kèm **ngày giờ** và dòng `Đinh Công Vinh Quang - 6451071061` cùng kết quả của Câu đó.
-
-## Ghi chú
-- Mỗi notebook tự chạy lại các bước trước (ô "Chuẩn bị") nên chạy độc lập được.
-- Cây ID3 dùng `DecisionTreeClassifier(criterion="entropy")`, CART dùng `criterion="gini"` (đúng theo hướng dẫn). Hình cây chỉ hiển thị 3 mức đầu cho dễ đọc (cây đầy đủ của Adult có hơn 10 nghìn nút).
-- Bài 7 dùng bộ chữ số viết tay có sẵn trong sklearn (`load_digits`, ảnh 8x8) đúng như tài liệu, nên không cần tải dữ liệu từ GitHub.
-- Ngưỡng đen/trắng trong Bài 7 được chỉnh từ 110 xuống 95 cho phù hợp với ảnh chụp (có bảng khảo sát ngưỡng trong notebook).
